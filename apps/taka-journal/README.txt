@@ -27,3 +27,11 @@ COPYRIGHT
 
 FILES: index.html, style.css, app.js, firebase-config.js, manifest.json, LICENSE.txt, sw.js, icon-192.png,
 icon-512.png, lib/ (PDF, JPG tools and the font). Keep all of them together.
+
+
+v26 — Loans
+Lent and borrowed money now lives on its own Loans page (Home strip, Settings > Loans, desktop sidebar, and the "Loan" tab in the entry form). It is never counted as spending or income. Balance includes loan money going out/coming back. Old entries can be moved with "Move to Loans".
+
+
+v27 — Investments and statements
+Investments (FDR, DPS, shares, business) have their own page with profit received, add more and withdraw. They never count as spending or income; Balance includes the money moving in and out. Downloads (PDF/JPG) are now A4 statements headed "টাকা জার্নাল" with account details, report type, period and clean tables.
