@@ -64,3 +64,14 @@ service cloud.firestore {
   - ক্যাটাগরি, বাজেট, পেমেন্ট পদ্ধতির সেটিংসেও একই নিয়ম: যে ডিভাইসে শেষে বদলানো হয়েছে সেটাই থাকে।
   - তবু মাঝে মাঝে More থেকে ব্যাকআপ ডাউনলোড করে রাখা ভালো।
   - ফ্রি প্ল্যানের সীমা (দিনে ৫০,০০০ রিড, ২০,০০০ রাইট) ব্যক্তিগত ব্যবহারের জন্য অনেক বেশি।
+
+
+KEEPING YOUR APP AND DATA PRIVATE
+---------------------------------
+1. Your data is never in these files. It lives on your phone and in your own cloud account. The files only contain the app itself.
+2. The two values in firebase-config.js are not passwords. Google designed them to be visible. What protects your data is the Firestore rule above (only the signed-in owner can read or write his own data).
+3. Once you and the people you trust have created your accounts, stop new sign-ups:
+   Firebase console > Authentication > Settings > User actions > turn OFF "Enable create (sign-up)" > Save.
+   (Turn it on again briefly only when you want to add someone.)
+4. Optional extra lock: Google Cloud console > APIs & Services > Credentials > your browser key > Application restrictions > Websites > add your site address.
+5. The app asks search engines not to list it (noindex), but anyone who knows the link can still open the page.

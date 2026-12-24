@@ -35,3 +35,15 @@ Lent and borrowed money now lives on its own Loans page (Home strip, Settings > 
 
 v27 — Investments and statements
 Investments (FDR, DPS, shares, business) have their own page with profit received, add more and withdraw. They never count as spending or income; Balance includes the money moving in and out. Downloads (PDF/JPG) are now A4 statements headed "টাকা জার্নাল" with account details, report type, period and clean tables.
+
+
+v28 — Names, budget link, profile, theme, CSV
+Entries now have an optional Name/purpose (people or places, with suggestions and a page per name) plus a Description. The Investment budget category follows the Investments section. Profile holds email, mobile, address and occupation, shown on statements. Sign out is on the profile card; the cloud sheet has Sync now. A light/dark switch sits in the sidebar and the mobile header, and the accent adapts to each mode. Every Export menu now has CSV as well as PDF and JPG.
+
+
+v29 — Monthly budgets
+Each month has its own budget. A budget carries over to the next month; changing it in one month affects only that month and future months, never past ones. "Many" entries have the optional Name field, and the name is shown with the other details instead of as the headline.
+
+
+v30 — Sync fix
+Editing an entry that has a Name or purpose is now detected and synced to other devices (before, the old version could come back).
