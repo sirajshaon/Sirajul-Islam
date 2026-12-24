@@ -47,3 +47,15 @@ Each month has its own budget. A budget carries over to the next month; changing
 
 v30 — Sync fix
 Editing an entry that has a Name or purpose is now detected and synced to other devices (before, the old version could come back).
+
+v31 — Photo adjust (move/zoom), select many entries to edit or delete, backup reminder.
+v32 — Bangla/English switch, text size.
+v33 — Choose home cards, three new cards, optional PIN lock.
+v34 — Recurring entries; removed unused old code.
+
+NOTES FOR FUTURE EDITS
+- New code goes before the "S=load();fixBud();rebuildHM();" line in app.js. Bump ?v=N (index.html, sw.js) and cache tj-vN.
+- New visible text needs a Bangla line (BN list). Check style.css before naming a class. Never change firebase-config.js.
+- Receipt photos already sync (Firestore users/{uid}/receipts). Settings sync covers categories, budgets and recurring (S.rec).
+- Test in a real browser; test sync with two browsers and a fake Firestore.
+Pending: none from the agreed list.
