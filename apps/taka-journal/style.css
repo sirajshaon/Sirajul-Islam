@@ -571,7 +571,6 @@ body.tjsel{padding-bottom:90px}
 body:has(.ov) #tjbar{display:none}
 
 /* v32 */
-.tjlang{flex:none;width:auto;min-width:42px;height:34px;margin:0;padding:0 8px;border-radius:17px;border:1px solid var(--ac);background:var(--cd);color:var(--tx);font-weight:700;font-size:13px}
 #app,#ov .sh{zoom:var(--tjz,1)}.tjfsb{display:flex;gap:8px;margin-top:10px}.tjfsb button{flex:1;margin:0}#tjfs{margin-top:12px}
 
 /* v33 */
@@ -586,3 +585,5 @@ body:has(.ov) #tjbar{display:none}
 #tjpin{margin-top:12px}
 #tjlock{position:fixed;inset:0;z-index:500;background:var(--bg);color:var(--tx);display:flex;align-items:center;justify-content:center;padding:24px}#tjlock>div{width:100%;max-width:280px;display:flex;flex-direction:column;gap:12px;text-align:center}#tjpi{text-align:center;font-size:24px;letter-spacing:8px}
 .hg.tjflex>*{order:0!important}.hg.tjflex>.c-side{gap:14px}.hg.tjflex>.c-side>*{margin:0!important}
+.tsw.tjlang i{font:700 11px/1 inherit;font-style:normal;font-size:11px}.tsw.tjlang .tk{font-size:11px;font-weight:700}
+.tsw.tjlang i{font-style:normal;font-size:11px;font-weight:700}.tsw.tjlang .tk{font-size:11px;font-weight:700}

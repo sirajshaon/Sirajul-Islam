@@ -53,6 +53,12 @@ v32 — Bangla/English switch, text size.
 v33 — Choose home cards, three new cards, optional PIN lock.
 v34 — Recurring entries; removed unused old code.
 
+v35 — ভাষা ও মুদ্রা
+বদলাল: বাংলা থেকে ইংরেজিতে ফেরা ঠিক হয়েছে; ভাষা বাটন লাইট/ডার্ক বাটনের মতো; ডেস্কটপে শুধু সাইডবারে; দ্বিতীয় ভাষা (বাংলা, সিলেটি, আরবি, হিন্দি, কোরিয়ান) ও ১০টি বিদেশি মুদ্রা; নতুন একাউন্টে ভাষা ও মুদ্রা বাছাই।
+সতর্কতা: রেট Google থেকে নয়, ExchangeRate-API থেকে (দিনে একবার বদলায়), Google-এর সাথে সামান্য ফারাক হতে পারে। হিসাব টাকাতেই জমা থাকে; অন্য মুদ্রার অঙ্ক রেটের সাথে বদলাবে। আরবি, হিন্দি, কোরিয়ানে শুধু প্রধান শব্দগুলো অনূদিত।
+পরীক্ষা হয়নি: আসল রেট সার্ভিস (নকল রেটে পরীক্ষা হয়েছে), দুই ডিভাইসে ভাষা/মুদ্রা সিঙ্ক।
+বাকি: আরবি/হিন্দি/কোরিয়ান পূর্ণ অনুবাদ, আরবির ডান-থেকে-বাম বিন্যাস, সিলেটি শব্দ যাচাই।
+
 NOTES FOR FUTURE EDITS
 - New code goes before the "S=load();fixBud();rebuildHM();" line in app.js. Bump ?v=N (index.html, sw.js) and cache tj-vN.
 - New visible text needs a Bangla line (BN list). Check style.css before naming a class. Never change firebase-config.js.
